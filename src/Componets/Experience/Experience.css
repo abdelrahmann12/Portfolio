@@ -1,0 +1,42 @@
+
+.exper{
+    .title{
+        p{
+
+        }
+        h2{
+            font-size: 35px;
+            padding: 10px 0;
+        }
+    }
+
+    .cards{
+
+
+        .exp-card{
+            border-radius: 15px;
+            padding: 20px;
+            background-color: var(--bgHeader);
+
+            .date{
+                color: var(--blue);
+            }
+
+            .info{
+                padding: 10px 0;
+
+                p{
+                    padding: 10px 0;
+                    color: var(--subtitle);
+                }
+            }
+
+            ul{
+                li{
+                    padding: 6px 0;
+                    color: rgb(210, 210, 200);
+                }
+            }
+        }
+    }
+}

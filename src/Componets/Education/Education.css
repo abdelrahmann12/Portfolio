@@ -1,0 +1,37 @@
+
+.Education{
+    .title{
+        h2{
+            font-size: 30px;
+            padding: 10px;
+        }
+    }
+    .education-cards{
+
+        .edu-card{
+            background-color: var(--bgHeader);
+            border-radius: 10px;
+            padding: 25px;
+
+            .info{
+                h3{
+
+                }
+                p{
+                    padding: 10px 0;
+                    color: var(--subtitle);
+                }
+                span{
+                    color: var(--blue);
+                }
+            }
+            
+            ul {
+                li{
+                    padding: 5px 0;
+                    color: orange ;
+                }
+            }
+        }
+    }
+}
