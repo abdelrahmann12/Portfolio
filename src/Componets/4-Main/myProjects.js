@@ -1,15 +1,27 @@
 export const myProjects = [
   {
-    projectTitle: "react project",
+    projectTitle: "Admin Dashboard",
     category: ["react"],
-    imgPath: "./images/1.jpg",
+    imgPath: "./images/AdminDashboard.png",
+    desc: "Admin Dashboard System built with React and Material-Ui,",
+    project_Link: `https://admin-dashboard-lemon-five-53.vercel.app/`,
+    gitHub_Link: `https://github.com/abdelrahmann12/Leon-Agency`,
   },
   {
-    projectTitle: "react & css project",
-    category: ["react", "css"],
-    imgPath: "./images/2.jpg",
+    projectTitle: "Leon-Agency",
+    category: ["html", "css"],
+    imgPath: "./images/Leon-Agency.png",
+    desc: `Super Creative & Minimal Agency Web Template`,
+    project_Link: `https://abdelrahmann12.github.io/Leon-Agency/`,
+    gitHub_Link: `https://github.com/abdelrahmann12/Leon-Agency`,
   },
-  { projectTitle: "css project", category: ["css"], imgPath: "./images/3.jpg" },
+  {
+    projectTitle: "E-commerce",
+    category: ["react"],
+    imgPath: "./images/E-commerce.png",
+    project_Link: `https://ecommerce-app-five-sand.vercel.app/`,
+    desc:"Modern E-commerce web application built with Next.js, featuring fast performance, responsive UI, and seamless user experience"
+  },
   {
     projectTitle: "react project",
     category: ["react"],

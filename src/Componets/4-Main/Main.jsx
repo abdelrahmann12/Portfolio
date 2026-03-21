@@ -88,8 +88,7 @@ const handleClick = (buttonCategory) => {
               <div className="info">
                 <h3 className="title">{item.projectTitle} </h3>
                 <p>
-                  Lorem ipsum dolor sit amet consectetur elit adipisicing . Ex
-                  tempore dolor in, accusantium laudantium accusamus.
+                 {item.desc}
                 </p>
 
                 <div className="card-footer">
@@ -98,8 +97,8 @@ const handleClick = (buttonCategory) => {
                     <div className="icon-github"></div>
                   </div>
 
-                  <a className="link" href="">
-                    more <span className="icon-arrow-right"></span>
+                  <a className="link" href={item.projectLink}>
+                    Live <span className="icon-arrow-right"></span>
                   </a>
                 </div>
               </div>

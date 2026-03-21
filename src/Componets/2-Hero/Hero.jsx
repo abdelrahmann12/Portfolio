@@ -1,9 +1,10 @@
+/* eslint-disable no-unused-vars */
 import React from 'react'
 import Lottie from "lottie-react";
 import "./Hero.css" 
 import { motion } from "motion/react"
 // @ts-ignore
-import eliotAvatar from "../../../src/assets/eliot-avatar.jpg"
+import myPhoto from "/images/Photo-removebg-preview.png"
 import codingBoy from "../../animation/Coding boy.json"
 
 export default function Hero() {
@@ -16,7 +17,7 @@ export default function Hero() {
           initial={{transform:"scale(0)"}}
           animate={{transform:"scale(1.1)"}}
           transition={{damping:6 , type: "spring" , stiffness:100}}
-           className='avatar' src={eliotAvatar} alt="" />
+           className='avatar' src={myPhoto} alt="" />
           <span className="icon-verified"></span> 
         </div>
         {/*  */}
